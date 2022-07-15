@@ -17,7 +17,13 @@ Have fun :)
 You are going to learn how to add [buttons](https://developer.android.com/reference/android/widget/Button) and [textbox](https://developer.android.com/reference/android/widget/EditText) to your main activity, how to [constraint](https://developer.android.com/reference/androidx/constraintlayout/widget/ConstraintLayout) them and how to interact with them using Java.
 <br />
 <br />
+You are going to learn how to setup and use **[toasts](https://developer.android.com/guide/topics/ui/notifiers/toasts)**.
+<br />
+<br />
 You are going to learn the [lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle) of an Activty.
 <br />
 <br />
 You are going to learn how to interact with a button's trigger like the [OnClickListener()](https://developer.android.com/reference/android/view/View.OnClickListener).
+<br />
+<br />
+You are going to learn how to get text from textboxes or set some text on them.
