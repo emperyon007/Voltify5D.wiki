@@ -18,3 +18,6 @@ You are going to learn how to add [buttons](https://developer.android.com/refere
 <br />
 <br />
 You are going to learn the [lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle) of an Activty.
+<br />
+<br />
+You are going to learn how to interact with a button's trigger like the [OnClickListener()](https://developer.android.com/reference/android/view/View.OnClickListener).
