@@ -1,3 +1,6 @@
 Welcome to the Voltify5D wiki!
 
-Hope you learn something frome this :)
+One day Benjamin Franklin said: 
+<br />
+<br />
+### "Tell me and I forget, teach me and I may remember, involve me and I learn."
