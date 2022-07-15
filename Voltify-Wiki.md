@@ -11,3 +11,5 @@ In this little project it's also included [XML](https://en.wikipedia.org/wiki/XM
 
 Have fun :)
 
+
+## Basic things you are going to learn
