@@ -11,8 +11,3 @@ In this little project it's also included [XML](https://en.wikipedia.org/wiki/XM
 
 Have fun :)
 
-<br />
-This app was made by:
-<br />
-Lorenzo Papini - ITTS A. Volta (PG) A.S. 21/22
-
