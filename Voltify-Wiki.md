@@ -1,4 +1,4 @@
-## Welcome to the Voltify5D wiki!
+## What is Voltify?
 
 Voltify it's a didactic app scripted in [Java](https://www.java.com/en/download/help/whatis_java.html) using [Android Studio](https://developer.android.com/studio) as [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
