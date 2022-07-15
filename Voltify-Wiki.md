@@ -26,4 +26,4 @@ You are going to learn the [lifecycle](https://developer.android.com/guide/compo
 You are going to learn how to interact with a button's trigger like the [OnClickListener()](https://developer.android.com/reference/android/view/View.OnClickListener).
 <br />
 <br />
-You are going to learn how to get text from textboxes or set some text on them.
+You are going to learn how to get text from textboxes.
