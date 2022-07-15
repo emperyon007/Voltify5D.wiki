@@ -1,6 +1,6 @@
 ## What is Voltify?
 
-Voltify it's a didactic app scripted in [Java](https://www.java.com/en/download/help/whatis_java.html) using [Android Studio](https://developer.android.com/studio) as [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment).
+Voltify is a didactic app scripted in [Java](https://www.java.com/en/download/help/whatis_java.html) using [Android Studio](https://developer.android.com/studio) as [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
 Voltify main task is to create two [activities](https://developer.android.com/guide/components/activities/intro-activities) and transfer data between them.
 
