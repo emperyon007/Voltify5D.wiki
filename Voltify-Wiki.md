@@ -14,4 +14,4 @@ Have fun :)
 
 ## Basic things you are going to learn
 
-You are going to learn how to add [buttons](https://developer.android.com/reference/android/widget/Button) and [textbox](https://developer.android.com/reference/android/widget/EditText) to your main activity, how to constrain them and how to interact with them using Java.
+You are going to learn how to add [buttons](https://developer.android.com/reference/android/widget/Button) and [textbox](https://developer.android.com/reference/android/widget/EditText) to your main activity, how to [constraint](https://developer.android.com/reference/androidx/constraintlayout/widget/ConstraintLayout) them and how to interact with them using Java.
