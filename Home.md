@@ -1,4 +1,4 @@
 ## Welcome to the Voltify5D wiki!
 
-One day Benjamin Franklin said: 
-### "Tell me and I forget, teach me and I may remember, involve me and I learn."
+One day Aristotle said: 
+### "For the things we have to learn before we can do them, we learn by doing them."
